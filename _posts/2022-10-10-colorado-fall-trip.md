@@ -1,6 +1,7 @@
 ---
 title: Colorado Fall Trip
 description: A written travelog of a 7-day fall trip to Colorado
+image: https://lh3.googleusercontent.com/pw/AL9nZEXzYEEGzdgmNQ-_aMXwbuJSrgeMAVOUE8HNnQVyJUdcBctsyLS-Prn8lC14iFbw61KonWFCzOSIBshPdczBnYajb5xe5WJf9CUGXzHfYMXIaHweq-RernqHGERaWZ6uNcaCrJlt54O-Z4gjiAE3ExHK1A=w1200-h630-c # Preview when shared
 categories:
 - Travel
 ---

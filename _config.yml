@@ -27,7 +27,6 @@ defaults:
       path: ""
     values:
       layout: default
-      image: /assets/images/social_image.jpg # Preview image when shared
   - scope:
       path: ""
       type: posts

@@ -10,7 +10,7 @@ Pages rebuild as you edit. Restart the server after changing `_config.yml`.
 
 ## Add content
 
-- **Post:** add `_posts/YYYY-MM-DD-title.md` with `title`, `description` and `categories`.
+- **Post:** add `_posts/YYYY-MM-DD-title.md` with `title`, `description` and `categories`. Optionally add `image` with a photo URL to use as the preview when the post is shared.
 - **Project:** add an entry to `_data/projects.yml`.
 - **Social link:** add an entry to `social_links` in `_config.yml`.
 

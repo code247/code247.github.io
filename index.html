@@ -1,0 +1,36 @@
+---
+redirect_from:
+  - /blog/
+  - /categories/
+  - /search/
+---
+<p>Hello 👋, welcome to my small home on the <em>interwebs</em>!</p>
+<p>I am a Software Engineer who is always keen to build stuff and solve interesting problems. (<em>cliché much</em>?) I'm also an <a href="https://fantasy.premierleague.com/">FPL</a> enthusiast ⚽, and I follow and play tennis with great interest 🎾.</p>
+
+<section>
+  <h2>Projects</h2>
+  <ul class="plain-list">
+    {% for project in site.data.projects %}
+    <li><a href="{{ project.url }}">{{ project.name }}</a><p>{{ project.description }}</p></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section>
+  <h2>Posts</h2>
+  <ul class="plain-list">
+    {% for post in site.posts %}
+    <li class="post-row"><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section>
+  <h2>Elsewhere</h2>
+  <ul class="link-row">
+    {% for link in site.social_links %}
+    <li><a href="{{ link.url }}" rel="me">{{ link.name }}</a></li>
+    {% endfor %}
+  </ul>
+  <p>Best way to contact me is via email at [firstname][lastname]24[at]gmail.com</p>
+</section>

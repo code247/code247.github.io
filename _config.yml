@@ -1,126 +1,42 @@
-# Site configuration
-# 1. Files excluded from Jekyll builds
-# 2. Installed Gems
-# 3. Gem settings
-# 4. Jekyll settings
-# 5. Collections
-# 6. Jekyll collections settings
-# 7. Site settings
-# 8. Site favicons & manifest icons
-# 9. Site navigation
+title: Sagar Manohar
+description: Personal blog of Sagar Manohar
+url: https://code247.github.io
+repo: https://github.com/code247/code247.github.io
+lang: en-US
+timezone: America/New_York
+permalink: pretty # Changing this breaks existing post URLs
+google_analytics: G-2EC06Z8KQT # Only loaded in production builds
 
-# 1. Files excluded from Jekyll builds
-exclude:
-- README.md
-- CODE_OF_CONDUCT.md
-- CONTRIBUTING.md
-- screenshot.png
-- LICENSE
-- CNAME
-- Gemfile
-- Gemfile.lock
-- alembic-jekyll-theme.gemspec
-- .jekyll-cache
+# Shown on the home page
+social_links:
+  - name: GitHub
+    url: https://github.com/code247
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/sagarmanohar
+  - name: Substack
+    url: https://sagarerr.substack.com
 
-# 2. Installed Gems
 plugins:
-- jekyll-sitemap
-- jekyll-mentions
-- jekyll-paginate
-- jekyll-seo-tag
-- jekyll-redirect-from
-- jekyll-feed
-- jekyll-commonmark
-- jekyll-include-cache
-- jemoji
+  - jekyll-feed
+  - jekyll-redirect-from
+  - jekyll-seo-tag
+  - jekyll-sitemap
 
-# 3. Gem settings
-paginate: 10 # jekyll-paginate > items per page
-paginate_path: blog/page:num # jekyll-paginate > blog page
-
-# 4. Jekyll settings
-sass:
-  style: compressed # Style compression
-permalink: pretty  # Permalink style (/YYYY/MM/DD/page-name/)
-excerpt_separator: <!-- more --> # Marks end of excerpt in posts
-timezone: America/New-York # Timezone for blog posts and alike
-
-# 5. Collections
-collections:
-  posts:
-    title: Blog # Needed for Siteleaf
-    output: true
-    description: "An archive of experiences, ideas and thoughts!" # The post list page content
-    feature_image: "https://picsum.photos/2560/600?image=866"
-
-# 6. Jekyll collections settings
 defaults:
-  -
-    scope:
+  - scope:
       path: ""
     values:
-      image: "/assets/images/social_image.jpg" # Default image for sharing
-  -
-    scope:
+      layout: default
+      image: /assets/images/social_image.jpg # Preview image when shared
+  - scope:
       path: ""
-      type: "posts"
+      type: posts
     values:
-      layout: post # Set the default layout for posts
-  -
-    scope:
-      path: ""
-      type: "pages"
-    values:
-      layout: page # Set the default layout for pages
+      layout: post
 
-# 7. Site settings
-encoding: utf-8 # Make sure the encoding is right
-lang: en-US # Set the site language
-title: "Sagar Manohar" # Site name or title, also used in jekyll-seo-tag
-logo: "/assets/logos/logo.svg" # Site logo, also used in jekyll-seo-tag
-description: "Personal blog of Sagar Manohar" # Site description and default description, also used in jekyll-seo-tag
-url: "https://code247.github.io" # Site url, also used in jekyll-seo-tag
-baseurl: ""
-repo: "https://github.com/code247/code247.github.io"
-# disqus: "alembic-1" # Blog post comments, uncomment the option and set the site ID from your Disqus account
-google_analytics: "G-2EC06Z8KQT"
-# google_analytics_anonymize_ip: ''
-service_worker: false # Will turn off the service worker if set to false
-css_inline: true # Will insert all styles into a single <style> block in the <head> element and remove the style <link> reference
-
-# 8. Site favicons & manifest icons
-favicons: # Favicons are also used in the manifest file. Syntax is 'size: path'
-  16: '/assets/logos/logo@16px.png'
-  32: '/assets/logos/logo@32px.png'
-  96: '/assets/logos/logo@96px.png'
-  120: '/assets/logos/logo@120px.png'
-  144: '/assets/logos/logo@144px.png'
-  180: '/assets/logos/logo@180px.png'
-  512: '/assets/logos/logo@512px.png'
-  1024: '/assets/logos/logo@1024px.png'
-
-# 9. Site navigation
-navigation_header:
-- title: Home
-  url: /
-- title: Blog
-  url: /blog/
-- title: Categories
-  url: /categories/
-- title: Substack
-  url: "https://sagarerr.substack.com"
-- title: Search
-  logo: "/assets/logos/search.svg"
-  url: /search/
-
-navigation_footer:
-- title: Built using Alembic Theme
-  url: https://alembic.darn.es
-
-social_links: # Appears in sidebar. Set the urls then uncomment and comment out as desired
-  LinkedIn: https://www.linkedin.com/in/sagarmanohar
-  GitHub: https://github.com/code247
-
-sharing_links: # Appear at the bottom of single blog posts, add as desired. The value can be 'true' or the desired button colour
-  Twitter: "#0d94e7"
-  Email: true
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - run
+  - vendor

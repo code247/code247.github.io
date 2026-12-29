@@ -1,5 +1,5 @@
 ---
-title: Grand Teton Yellowstone
+title: Grand Teton & Yellowstone Trip
 description: A written travelog of a 7-day trip to Grand Teton and Yellowstone National Park
 categories:
 - Travel

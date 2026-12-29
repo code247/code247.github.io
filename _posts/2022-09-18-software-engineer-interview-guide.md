@@ -3,7 +3,6 @@ title: Software Engineer Interview Guide
 description: A prep guide for Software Engineers appearing for technical interviews
 categories:
 - Tech
-feature_image: "/assets/images/job_search.jpg"
 ---
 
 Love it or hate it, anyone looking for a gig as a Software Engineer has to go through the grueling Tech interview loop before landing that lucrative offer. As of writing this in late 2022, many have complained about the way tech interviews are conducted without offering a working alternative. So here is me documenting my experience while going through it earlier this year.

@@ -1,4 +1,4 @@
-<figure class="figure  figure--{{ include.position | default: 'center' }}">
-  <img class="image" src="{{ include.image }}" referrerpolicy="no-referrer" alt="{{ include.alt | default: include.caption }}" {{ include.width ? include.width | prepend: 'width="' | append: '"' }} {{ include.height ? include.height | prepend: 'height="' | append: '"' }}>
-  {% if include.caption %}<figcaption class="caption">{{ include.caption }}</figcaption>{% endif %}
+<figure>
+  <img src="{{ include.image | relative_url }}" alt="{{ include.alt | default: include.caption }}"{% if include.width %} width="{{ include.width }}"{% endif %}{% if include.height %} height="{{ include.height }}"{% endif %} loading="lazy" referrerpolicy="no-referrer">
+  {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
 </figure>

@@ -1,0 +1,7 @@
+# One entry per project, shown on the home page in this order.
+- name: Fantasy Nutmeg
+  url: https://www.fantasynutmeg.com/
+  description: A companion site for Fantasy Premier League players.
+- name: Tennistat
+  url: https://tennistat.com/
+  description: A place to explore historical tennis stats.

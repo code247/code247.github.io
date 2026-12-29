@@ -3,7 +3,6 @@ title: Using APScheduler for cron jobs on Heroku
 description: A tutorial to schedule cron jobs on Heroku
 categories:
 - Tech
-feature_image: "/assets/images/cron.png"
 ---
 
 Python has been the go-to language for many developers playing around with data for some time now. In case of pet projects, the data often resides in a remote location accessed through REST API. Or the data needs to be updated periodically. Or the data simply needs computation every time it arrives. For such repetitive tasks, [APScheduler](https://apscheduler.readthedocs.io/en/latest/) is a very handy Python library that can be used to design [cron](https://www.dyclassroom.com/reference-server/how-to-create-a-cron-job) style jobs to execute at a later time.
@@ -20,7 +19,26 @@ Exhaustive documentation for the library can found [here](https://apscheduler.re
 
 Now, in root of your Flask app, you can create a file jobs.py as:
 
-<script src="https://gist.github.com/code247/99ed27f22acaf6493172b3365f508a4f.js"></script>
+```python
+from apscheduler.schedulers.blocking import BlockingScheduler
+from helper import your_function_a, your_function_b
+
+sched = BlockingScheduler()
+
+@sched.scheduled_job('interval', minutes='30')
+def print_data():
+    print("Have a good day!")
+
+@sched.scheduled_job('cron', day_of_week='sat-sun', hour='8-14', minute='0-59/10', timezone='America/New_York')
+def update_a():
+    your_function_a()
+
+@sched.scheduled_job('cron', day_of_week='fri', hour='15-19/2', timezone='America/New_York')
+def update_b():
+    your_function_b()
+
+sched.start()
+```
 
 Explaining it line by line, line 1 is the standard import. Line 2 is importing the functions that you have written that you want to run at specific time.
 

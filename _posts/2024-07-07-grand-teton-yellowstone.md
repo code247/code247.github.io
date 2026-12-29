@@ -5,7 +5,7 @@ categories:
 - Travel
 ---
 
-Rocky Mountains has somewhat become an annual pilgrimage for us now. We have been witnessing the same mountain range for
+The Rocky Mountains have somewhat become an annual pilgrimage for us now. We have been witnessing the same mountain range for
 the last three years. It started with visiting Glacier National Park (NP) in Montana in 2021. Then it was Rocky Mountain
 NP in Colorado in 2022. After that it was Banff & Jasper NP up in Canada. In 2024, we continued the tradition by 
 visiting Grand Teton & Yellowstone NP in Northwestern Wyoming.
@@ -13,17 +13,17 @@ visiting Grand Teton & Yellowstone NP in Northwestern Wyoming.
 We wrapped the bookings in March and managed to get some sweet deals. In hindsight, the best decision was picking where 
 to fly in to and out of. In order to avoid the mundane drive from Salt Lake City to Jackson, we decided it was worth 
 splurging on a direct flight to Jackson Hole. On our way back, we flew out of Bozeman, MT. When it came to the actual 
-prices, it was in fact quite reasonable at about ~$500. It was super convenient that both the flights were from EWR.
+prices, it was in fact quite reasonable at about $500. It was super convenient that both flights were from EWR.
 
 Our flight to Jackson Hole was an evening one around 6PM and landing there around 9PM, just in time to catch the sunset. 
 Jackson Hole has the unique distinction of being the only airport inside a national park in the US. The landing approach 
-was nothing short of breathtaking. With the Grand Teton range towering over the West side of airport, we were able to 
+was nothing short of breathtaking. With the Grand Teton range towering over the West side of the airport, we were able to 
 catch the last glimpse of the sun above the mountain range. Being next to the mountain, the approach was quite turbulent
 as expected. Being a small airport, the walk out of the plane was down a spiraling ramp where the snow capped mountains 
 were welcoming us with the backdrop of a twilight sky.
 
 We picked up our rental car, grabbed a Domino's pizza and checked in to a small inn just outside Jackson. On Day 2, we 
-checked out to actually start our trip. Picked up bear spray rental on the way. First stop was visiting the Visitor 
+checked out to actually start our trip. Picked up a bear spray rental on the way. First stop was visiting the Visitor 
 center near Moose. It was somewhat new and featured good info about the region. From there, the next stop was Taggart 
 Lake Loop. At the end of the day, we checked in to Signal Mountain Lodge. The lodge is on a lakefront and featured 
 multiple separate cabins. Ours was one of them and it was cozy and warm (a bit too much at times).
@@ -42,8 +42,8 @@ marina spot on Jackson Lake. The Thai Pizza was unique!
 The drive up to Yellowstone starts getting eerie with a changing landscape. It starts to feel that you're stepping into 
 an altogether different kind of planet. One where something is brewing under your feet, about to boil over. We stayed in
 West Yellowstone, MT, a town in the middle of nowhere solely catering to the tourists thronging the park every summer.
-Over next couple of days, we covered all the routine spots with Old Faithful, Biscuit Geyser Basin (which incidentally 
-had an explosion in a couple of months), Norris Geyser Basin, and Gardiner. There was a some snow sprinkling on the way 
+Over the next couple of days, we covered all the routine spots with Old Faithful, Biscuit Geyser Basin (which incidentally 
+had an explosion a couple of months later), Norris Geyser Basin, and Gardiner. There was some snow sprinkling on the way 
 back from Gardiner to West Yellowstone. I found Gardiner prettier but West Yellowstone is more convenient relative 
 to all the famous spots. 
 

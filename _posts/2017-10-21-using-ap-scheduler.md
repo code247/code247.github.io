@@ -7,6 +7,8 @@ categories:
 
 Python has been the go-to language for many developers playing around with data for some time now. In case of pet projects, the data often resides in a remote location accessed through REST API. Or the data needs to be updated periodically. Or the data simply needs computation every time it arrives. For such repetitive tasks, [APScheduler](https://apscheduler.readthedocs.io/en/latest/) is a very handy Python library that can be used to design [cron](https://www.dyclassroom.com/reference-server/how-to-create-a-cron-job) style jobs to execute at a later time.
 
+_Update: Heroku ended its free tier in November 2022, so this setup now needs a paid plan._
+
 When it comes to pet projects, [Heroku](https://www.heroku.com/) is a reliable platform to host your web app with its free tier. There are options like Heroku Scheduler add-on to schedule jobs. I’m going to describe how to use APScheduler to achieve this. For the explanation, I’m using a Flask app as a reference.
 
 Firstly, you’ll have to install the library using pip by:
@@ -15,9 +17,9 @@ Firstly, you’ll have to install the library using pip by:
 $ pip install apscheduler
 ```
 
-Exhaustive documentation for the library can found [here](https://apscheduler.readthedocs.io/en/latest/).
+Exhaustive documentation for the library can be found [here](https://apscheduler.readthedocs.io/en/latest/).
 
-Now, in root of your Flask app, you can create a file jobs.py as:
+Now, in the root of your Flask app, you can create a file jobs.py as:
 
 ```python
 from apscheduler.schedulers.blocking import BlockingScheduler
@@ -40,7 +42,7 @@ def update_b():
 sched.start()
 ```
 
-Explaining it line by line, line 1 is the standard import. Line 2 is importing the functions that you have written that you want to run at specific time.
+Explaining it line by line, line 1 is the standard import. Line 2 is importing the functions that you have written that you want to run at a specific time.
 
 There are different types of scheduler of which BlockingScheduler is the common one and one you will likely end up using.
 
@@ -48,7 +50,7 @@ For each cron-style job you want to create, you have to create a function in you
 
 First parameter is the type of job. Following are possible values based on your requirement:
 
-- interval : This should be used when you want to run a function after fixed number of hours/minutes/seconds irrespective of day/month/year.
+- interval : This should be used when you want to run a function after a fixed number of hours/minutes/seconds irrespective of day/month/year.
 - cron : This should be used when you want to run a function at a particular day/month/year at a particular hour/minute/second.
 - date: This is used to run a one-off job on a particular date at a particular time.
 
@@ -63,7 +65,7 @@ Another example of hour/minute/second specification can be ‘a-b/c’ which imp
 
 E.g. run a cron job every 15 minutes between 12PM to 4PM on weekends would translate to (‘cron’, day_of_week= ‘sat-sun’, hour = ‘12–16’, minute = ‘0–59/15’, timezone = ‘America/New_York’)
 
-After specifying the jobs in jobs.py, you have to add it Procfile so that Heroku would allot a ‘clock’ dyno to it. The Procfile would look like:
+After specifying the jobs in jobs.py, you have to add it to the Procfile so that Heroku would allot a ‘clock’ dyno to it. The Procfile would look like:
 
 ```
 web: *command to run your flask app*

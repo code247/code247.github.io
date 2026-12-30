@@ -79,6 +79,12 @@ a.site-name:hover { text-decoration: underline; }
 .post-row { display: flex; align-items: baseline; gap: 0.75rem; }
 .post-row::after { content: ""; order: 1; flex: 1; min-width: 0.75rem; border-bottom: 2px dotted var(--muted); opacity: 0.45; }
 .post-row time { order: 2; flex: none; }
+/* Too narrow for one line: put every date under its title so rows match. */
+@media (max-width: 36rem) {
+  .post-row { display: block; }
+  .post-row::after { content: none; }
+  .post-row time { display: block; }
+}
 .link-row { display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; }
 .link-row li { margin: 0; }
 
